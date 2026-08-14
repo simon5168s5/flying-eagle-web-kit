@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "kitId": "web",
+  "courseVersion": "0.10.0",
+  "mounts": [
+    {
+      "source": "apps/web",
+      "destination": "apps/web"
+    }
+  ]
+}
